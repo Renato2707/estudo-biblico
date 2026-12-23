@@ -1,0 +1,35 @@
+name: Restaurar arquivos binários
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "_binarios/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  restaurar:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, 'base64')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Juntar as partes e decodificar
+        run: |
+          cat _binarios/biblia_estudo.sqlite.gz.b64.part* | base64 -d > biblia_estudo.sqlite.gz
+          mkdir -p fontes
+          cat _binarios/biblia-sagrada.epub.b64.part* | base64 -d > fontes/biblia-sagrada.epub
+          echo "bf87f067b701b6c877a5fe3ecc7cb5c024422c2671ee2d2802e73f08fc9e0d35  biblia_estudo.sqlite.gz" | sha256sum -c -
+          echo "d4f9d9a53e17851d359fac4766cd454a484e6a5e374d0f0c185cb60591cd7585  fontes/biblia-sagrada.epub" | sha256sum -c -
+          gunzip -t biblia_estudo.sqlite.gz
+          unzip -tq fontes/biblia-sagrada.epub
+      - name: Gravar os arquivos originais e remover as partes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -r -q _binarios
+          git add biblia_estudo.sqlite.gz fontes/biblia-sagrada.epub
+          git commit -m "Restaura biblia_estudo.sqlite.gz e fontes/biblia-sagrada.epub"
+          git push
