@@ -20,7 +20,8 @@ Aula 5 — Seria o Gênesis um plágio?
 - Deus existe antes do universo; 
 - o homem é criado por um ato de graça, e não do sangue de um deus morto, como Kingu; 
 - os astros não são deuses; 
-- o jardim é um presente ao homem, e não um lugar para os deuses. 
+- o jardim é um presente ao homem, e não um lugar para os deuses; 
+- Deus é servo, não explorador. 
 
 • Além disso, um mito que copia outro costuma ficar mais elaborado, e o Gênesis é mais simples. 
 
