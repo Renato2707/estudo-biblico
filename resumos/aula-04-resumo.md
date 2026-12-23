@@ -1,68 +1,71 @@
 Aula 4 — Autoria e hipótese documentária
 
-• A aula retoma a autoria do Gênesis para responder à hipótese documentária da alta crítica, muito ensinada em seminários de teologia.
+• Esta aula retoma a autoria do Gênesis para responder à hipótese documentária da alta crítica, muito ensinada em seminários de teologia.
 
 • Na tradição judaica e cristã, Moisés escreveu o Gênesis por volta do século XV a.C.
 • O próprio Jesus chamou o Pentateuco de livros de Moisés.
 • Por isso, negar a autoria mosaica coloca o teólogo cristão na posição de corrigir Jesus.
 
-• A hipótese documentária foi proposta pelo médico francês Jean Astruc e sistematizada pelo alemão Wellhausen.
-• Segundo ela, o Pentateuco seria uma colagem tardia feita por um editor a partir de quatro documentos, conhecidos pela sigla JEDP:
-- Javista (chama Deus de YHWH);
-- Eloísta (chama Deus de Elohim);
-- Deuteronomista (repetição);
-- Sacerdotal (composto por sacerdotes).
+• A hipótese documentária, ao contrário, nega que Moisés seja o autor do Pentateuco.
+• Ela foi proposta pelo médico francês Jean Astruc e sistematizada pelo alemão Wellhausen.
+• Segundo ela, o Pentateuco seria uma colagem tardia, feita por um editor a partir de quatro documentos, conhecidos pela sigla JEDP:
+- o Javista, que chama Deus de YHWH;
+- o Eloísta, que chama Deus de Elohim;
+- o Deuteronomista, ligado à repetição;
+- o Sacerdotal, que teria sido composto por sacerdotes.
 
-• Os críticos se apoiam em três observações:
+• Para defender essa hipótese, os críticos se apoiam em três observações:
 
-- Mudança do nome de Deus: em Gn 1, o Criador é chamado só de אֱלֹהִים (Elohim, "Deus").
-- A partir de Gn 2:4, passa a ser יְהוָה אֱלֹהִים (YHWH Elohim, "SENHOR Deus").
+- A primeira é a mudança do nome de Deus: em Gn 1, o Criador é chamado só de אֱלֹהִים (Elohim, "Deus").
+- A partir de Gn 2:4, porém, ele passa a ser chamado de יְהוָה אֱלֹהִים (YHWH Elohim, "SENHOR Deus").
 
-- Repetição aparente: Gn 2:4 ("Esta é a gênese dos céus e da terra...") parece recomeçar a narrativa já concluída em Gn 1.
-- Seria como quem termina de contar a vida de João e Maria e começa do zero.
+- A segunda é uma repetição aparente: Gn 2:4 ("Esta é a gênese dos céus e da terra...") parece recomeçar a narrativa já concluída em Gn 1.
+- Seria como alguém que termina de contar a vida de João e Maria e depois começa a contá-la do zero.
 
-- Supostas contradições:
-- em Gn 1 os animais vêm antes do homem, e em Gn 2 parecem vir depois;
-- em Gn 1:27 homem e mulher parecem criados juntos, e em Gn 2 Eva vem depois, da costela de Adão;
-- no dilúvio, Gn 6:19 fala em dois animais de cada espécie, e Gn 7:2 em sete pares dos limpos.
+- A terceira são supostas contradições:
+- em Gn 1, os animais são criados ANTES do homem, enquanto em Gn 2 eles parecem ser criados DEPOIS;
+- em Gn 1:27, homem e mulher parecem criados JUNTOS, enquanto em Gn 2 Eva é criada DEPOIS, da costela de Adão;
+- no dilúvio, Gn 6:19 fala em DOIS animais de cada espécie, enquanto Gn 7:2 fala em SETE pares dos animais limpos.
 
 • As respostas a esses argumentos são diretas:
 
-- Falta de consenso: Norman Whybray (Introdução ao Pentateuco) aponta forte desacordo entre os críticos.
-- Eles não concordam sobre quando, por que, como ou por quem o Pentateuco chegou à forma atual, com datas divergindo em mais de 500 anos.
-- A teoria foi de dois para três e depois quatro autores, acumulando contradições internas.
-- Por isso, foi abandonada por muitos estudiosos, inclusive ateus.
+- A primeira resposta é a falta de consenso: Norman Whybray (Introdução ao Pentateuco) aponta forte desacordo entre os próprios críticos.
+- Eles não concordam sobre quando, por que, como ou por quem o Pentateuco chegou à forma atual, e suas datas divergem em mais de 500 anos.
+- A teoria começou com dois autores, passou a três e depois a quatro, acumulando contradições internas.
+- Por isso, ela foi abandonada por muitos estudiosos, inclusive por ateus.
 
-- Mudança de estilo: Kenneth Kitchen (Universidade de Liverpool) demonstra isso com evidências arqueológicas.
-- Variar o estilo indica mudança de assunto, não de autor.
-- A inscrição biográfica do oficial egípcio Uni (cerca de 2400 a.C.) tem pelo menos quatro estilos no mesmo texto.
-- Ainda assim, ninguém duvida de sua autoria única.
+- A segunda resposta trata da mudança de estilo.
+- Kenneth Kitchen (Universidade de Liverpool) demonstra, com evidências arqueológicas, que essa mudança não prova autores diferentes.
+- Variar o estilo indica mudança de ASSUNTO, e NÃO mudança de AUTOR.
+- Por exemplo, a inscrição biográfica do oficial egípcio Uni (cerca de 2400 a.C.) tem pelo menos quatro estilos no mesmo texto.
+- Ainda assim, ninguém duvida de que essa inscrição tenha um único autor.
 
-- Vários nomes para a divindade: em hinos egípcios de um só autor, o deus Rá recebe quatro nomes diferentes no mesmo documento.
-- Isso serve para destacar aspectos distintos de sua personalidade.
-- Nenhum egiptólogo atribui esses hinos a autores diferentes.
+- A terceira resposta trata dos vários nomes da divindade: em hinos egípcios escritos por um só autor, o deus Rá recebe quatro nomes diferentes no mesmo documento.
+- Essa variação serve para destacar aspectos distintos da personalidade do deus.
+- Por isso, nenhum egiptólogo atribui esses hinos a autores diferentes.
 
-- Transcendência e intimidade: críticos dizem que Gn 1 mostra um Deus distante e majestoso e Gn 2, um Deus antropomórfico.
-- Porém, Gn 1 também usa antropomorfismos (Deus viu, disse, achou bom).
-- A diferença é intencional: Gn 1 mostra Deus transcendente, e Gn 2 mostra o mesmo Deus íntimo e imanente.
-- É como quem fala formalmente de "o presidente dos Estados Unidos, Donald Trump" e depois, numa conversa entre amigos, diz apenas "o Trump".
+- A quarta resposta trata da transcendência e da intimidade: os críticos dizem que Gn 1 mostra um Deus DISTANTE e majestoso, e Gn 2, um Deus antropomórfico.
+- Porém, Gn 1 também usa antropomorfismos, pois nele Deus vê, fala e acha bom o que fez.
+- A diferença entre os capítulos é intencional: Gn 1 mostra Deus TRANSCENDENTE, e Gn 2 mostra o mesmo Deus ÍNTIMO e imanente.
+- É como quem fala formalmente do "presidente dos Estados Unidos, Donald Trump" e depois, numa conversa entre amigos, diz apenas "o Trump".
 
-- Vegetação: não há contradição entre Gn 1:11-12 e Gn 2:5.
-- Gn 1 fala da vegetação em geral, criada antes do homem.
-- Gn 2:5 fala das plantas cultivadas do jardim do Éden, que surgiram depois que Deus formou o homem e plantou o jardim.
+- A quinta resposta trata da vegetação: não há contradição entre Gn 1:11-12 e Gn 2:5.
+- Gn 1 fala da vegetação EM GERAL, criada ANTES do homem.
+- Já Gn 2:5 fala das plantas CULTIVADAS do jardim do Éden, que surgiram DEPOIS que Deus formou o homem e plantou o jardim.
 
-- Animais: em Gn 2:19, a forma verbal hebraica significa "havendo formado".
-- Ou seja, uma vez que Deus já havia criado os animais antes do homem, trouxe-os a Adão para ver que nome ele lhes daria.
+- A sexta resposta trata dos animais: em Gn 2:19, a forma verbal hebraica significa "havendo formado".
+- Ou seja, Deus já havia criado os animais ANTES do homem e depois os trouxe a Adão para ver que nome ele lhes daria.
+- Portanto, Gn 2 NÃO diz que os animais foram criados depois do homem.
 
-- Por que contar em pares? Gleason Archer explica que o Gênesis usa a técnica de recapitulação.
-- Moisés era semita e cresceu no Egito, onde tudo era contado em pares para facilitar a memorização.
-- Exemplos egípcios: Alto e Baixo Egito, as duas coroas do faraó e "as duas terras".
-- Até os mitos egípcios de criação seguiam isso: um relato geral seguido da criação específica do homem do barro por Khnum.
-- A poesia hebraica segue o mesmo padrão, como no Salmo 51, onde cada ideia é repetida em par:
+- Por fim, resta a pergunta: por que contar em pares? Gleason Archer explica que o Gênesis usa a técnica da recapitulação.
+- Moisés era semita e cresceu no Egito, onde tudo era contado em pares, para facilitar a memorização.
+- Exemplos egípcios desse costume são o Alto e o Baixo Egito, as duas coroas do faraó e a expressão "as duas terras".
+- Até os mitos egípcios de criação seguiam esse padrão: um relato geral, seguido da criação específica do homem do barro por Khnum.
+- A poesia hebraica segue o mesmo padrão, como no Salmo 51, em que cada ideia é repetida em par:
 - "compadece-te... apaga as minhas transgressões"; "lava-me... purifica-me"; "nasci em iniquidade... em pecado me concebeu minha mãe".
 - Todo o Gênesis é estruturado em pares: luz e trevas, tarde e manhã, águas de cima e de baixo, seco e molhado.
-- Também luminar maior e menor, vida marinha e nos ares, animais domésticos e selvagens, homem e mulher.
+- Também aparecem em pares o luminar maior e o menor, a vida marinha e a vida nos ares, os animais domésticos e os selvagens, o homem e a mulher.
 - O mito sumério de Enki e Ninmah também é narrado em pares.
 
-• À luz da cultura do Antigo Oriente Próximo, Moisés escreveu como se esperava de um autor de seu tempo.
-• As duplicações e os nomes de Deus não provam múltiplos autores.
+• Portanto, à luz da cultura do Antigo Oriente Próximo, Moisés escreveu como se esperava de um autor de seu tempo.
+• As duplicações e os diferentes nomes de Deus NÃO provam múltiplos autores, mas refletem o modo de narrar daquela época.
