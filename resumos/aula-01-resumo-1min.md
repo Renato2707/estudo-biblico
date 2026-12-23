@@ -1,7 +1,8 @@
 Aula 1 — Introdução ao Gênesis (1 min)
 
 • A cópia mais antiga do Gênesis é de cerca de 100 a.C. (Mar Morto).
-• Na Antiguidade, todos atribuíam o livro a Moisés; só na modernidade surgiu a tese de compilação tardia.
+• Na Antiguidade, todos atribuíam o livro a Moisés.
+• Só na modernidade surgiu a tese de compilação tardia.
 
 • A favor de Moisés:
 - estilo compatível com línguas do fim da Idade do Bronze (ugarítico, babilônio, sumeriano);
